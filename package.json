@@ -13,7 +13,7 @@
     "elementtree": "0.1.6",
     "express": "^4.17.3",
     "feedparser": "1.1.4",
-    "google-play-scraper": "^7.0.0",
+    "google-play-scraper": "^10.1.4",
     "method-override": "^2.3.10",
     "moment": "^2.29.4",
     "moment-timezone": "0.5.13",
