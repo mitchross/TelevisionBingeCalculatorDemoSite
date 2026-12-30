@@ -4,17 +4,16 @@ Personal project to learn a little NodeJS and Angular. I wanted to be able to tr
 #Fun CSS stuff
 * Google Material CSS ->http://www.getmdl.io/index.html
 
-# Requirements
-* Mongodb
-* NodeJS
-* NPM
-* Bower
+## Run the demo
 
-# Getting started
-* Start Mongo ( ie, "sudo mongod" if on osx )
-* cd to Sever and run "npm install" after that goto cd public and run "bower install"
-* Start the app, "cd Server" then run " node server.js"
-* Open Browser and point to "http://localhost:3000"
+1. Install Node.js 26 LTS and MongoDB.
+2. Run `npm ci` in the repository root.
+3. Set `MONGODB_URI` to a development database, such as `mongodb://127.0.0.1:27017/tvbc`.
+4. Run `npm start`.
+5. Open http://localhost:3000.
+
+Run `npm test` to check the routes without a database or external network access.
+The demo has no authentication. Keep it on a trusted development machine.
 
 # Adding data
 * POST
